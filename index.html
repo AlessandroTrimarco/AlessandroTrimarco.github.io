@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alessandro Trimarco — AI Solutions Engineer</title>
+<meta name="description" content="AI Solutions Engineer building production LLM pipelines, RAG systems, and automation. Open to remote.">
+<style>
+:root{--bg:#0a0a0f;--card:#111118;--border:#1e1e2e;--gold:#f5c518;--text:#e8e8f0;--muted:#888;--accent:#4a9eff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.6;min-height:100vh}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{max-width:860px;margin:0 auto;padding:80px 24px 60px}
+.hero-tag{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;line-height:1.05;letter-spacing:-2px;margin-bottom:20px}
+.hero h1 span{color:var(--gold)}
+.hero-sub{font-size:18px;color:var(--muted);max-width:560px;margin-bottom:32px}
+.hero-links{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;font-size:14px;font-weight:600;transition:opacity .2s}
+.btn-primary{background:var(--gold);color:#000}
+.btn-secondary{background:var(--card);border:1px solid var(--border);color:var(--text)}
+.btn:hover{opacity:.85;text-decoration:none}
+.stats{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats-inner{max-width:860px;margin:0 auto;padding:32px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:24px}
+.stat-item{text-align:center}
+.stat-num{font-size:32px;font-weight:800;color:var(--gold);display:block}
+.stat-label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+section{max-width:860px;margin:0 auto;padding:60px 24px}
+.section-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+h2{font-size:28px;font-weight:700;margin-bottom:32px;letter-spacing:-0.5px}
+.projects{display:grid;gap:20px}
+.project-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:28px;transition:border-color .2s}
+.project-card:hover{border-color:var(--gold)}
+.project-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;flex-wrap:wrap;gap:8px}
+.project-title{font-size:18px;font-weight:700}
+.badge{font-size:11px;padding:3px 10px;border-radius:20px;font-weight:600}
+.badge-green{background:#1a2a1a;color:#4caf50}
+.badge-blue{background:#1a1a2a;color:var(--accent)}
+.project-stack{font-size:12px;color:var(--muted);margin-bottom:12px;font-family:monospace}
+.project-desc{font-size:14px;color:#bbb;margin-bottom:16px;line-height:1.7}
+.modules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.module{background:#0d0d14;border:1px solid var(--border);border-radius:8px;padding:16px}
+.module-icon{font-size:20px;margin-bottom:6px}
+.module-title{font-size:13px;font-weight:700;margin-bottom:4px}
+.module-desc{font-size:11px;color:var(--muted);line-height:1.6}
+.project-metrics{display:flex;gap:16px;flex-wrap:wrap}
+.metric{font-size:12px;color:var(--muted)}
+.metric strong{color:var(--text)}
+.project-links{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}
+.tag-link{font-size:12px;padding:4px 12px;border-radius:6px;background:rgba(74,158,255,.1);border:1px solid rgba(74,158,255,.2);color:var(--accent)}
+.stack-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.stack-category{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.stack-tags{display:flex;flex-wrap:wrap;gap:6px}
+.stack-tag{font-size:12px;padding:3px 10px;border-radius:6px;background:var(--card);border:1px solid var(--border);color:var(--muted)}
+.contact-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:40px;text-align:center}
+.contact-box h3{font-size:24px;font-weight:700;margin-bottom:8px}
+.contact-box p{color:var(--muted);margin-bottom:24px;line-height:1.8}
+.contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.contact-link{padding:12px 24px;border-radius:8px;font-weight:600;font-size:14px;background:var(--border);color:var(--text);transition:background .2s}
+.contact-link:hover{background:var(--gold);color:#000;text-decoration:none}
+footer{border-top:1px solid var(--border);padding:24px;text-align:center;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-tag">Available for Remote Work · Buenos Aires, Argentina</div>
+  <h1>I build AI systems<br>that run <span>in production.</span></h1>
+  <p class="hero-sub">Not demos. Not prototypes. Systems serving real users, real transactions, and real business decisions — daily.</p>
+  <div class="hero-links">
+    <a href="https://github.com/AlessandroTrimarco/aires-burger-case-study" class="btn btn-primary">View Case Study</a>
+    <a href="https://github.com/AlessandroTrimarco/monetary-agent" class="btn btn-secondary">Monetary Agent</a>
+    <a href="mailto:alevibecoding@gmail.com" class="btn btn-secondary">Contact Me</a>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Locations served</span></div>
+    <div class="stat-item"><span class="stat-num">236</span><span class="stat-label">Daily users</span></div>
+    <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">AI modules live</span></div>
+    <div class="stat-item"><span class="stat-num">27</span><span class="stat-label">Data collectors</span></div>
+    <div class="stat-item"><span class="stat-num">€88k</span><span class="stat-label">Revenue/mo processed</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="section-label">Production Systems</div>
+  <h2>What I've shipped</h2>
+  <div class="projects">
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-title">Aires Burger — Enterprise AI Platform</span>
+        <span class="badge badge-green">Live · Production</span>
+      </div>
+      <div class="project-stack">PHP · MySQL · OpenRouter · n8n · 260+ files · 172 DB tables</div>
+      <p class="project-desc">End-to-end AI automation for a 14-location restaurant chain in Spain. Six AI modules running 24/7 — built and maintained solo.</p>
+      <div class="modules">
+        <div class="module"><div class="module-icon">🧠</div><div class="module-title">Executive AI Dashboard</div><div class="module-desc">Natural language queries → intent detection → KPIs, charts, strategic recommendations</div></div>
+        <div class="module"><div class="module-icon">🔔</div><div class="module-title">Notification Engine</div><div class="module-desc">27 SQL collectors → LLM humanization → role-aware alerts. Zero maintenance.</div></div>
+        <div class="module"><div class="module-icon">🎙️</div><div class="module-title">Meeting Intelligence</div><div class="module-desc">Audio → Whisper transcript → LLM task extraction → structured PDF report</div></div>
+        <div class="module"><div class="module-icon">📚</div><div class="module-title">RAG Assistant</div><div class="module-desc">Admin-loaded knowledge base · semantic search · grounded answers · TTS</div></div>
+        <div class="module"><div class="module-icon">🐛</div><div class="module-title">AI Bug Triage</div><div class="module-desc">Employee reports → auto-classification + diagnosis + effort estimation</div></div>
+        <div class="module"><div class="module-icon">🔍</div><div class="module-title">Fraud Detection</div><div class="module-desc">Forensic account analysis. Resolved 41 multiclaim cases (~€12k recovered).</div></div>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/AlessandroTrimarco/aires-burger-case-study" class="tag-link">Full Case Study →</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-title">Monetary Agent — AI Finance SaaS</span>
+        <span class="badge badge-blue">Open Source · Live</span>
+      </div>
+      <div class="project-stack">Next.js 15 · TypeScript · Prisma · PostgreSQL · OpenRouter · MercadoPago</div>
+      <p class="project-desc">AI expense tracker that replaces manual entry. One receipt photo creates 10+ categorized transactions. Voice registration. AI CSV migration from any competitor app.</p>
+      <div class="project-metrics">
+        <span class="metric"><strong>Top 50</strong> Finance apps (Play Store)</span>
+        <span class="metric"><strong>Freemium</strong> + MercadoPago</span>
+        <span class="metric"><strong>SSE streaming</strong> + tool calling</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/AlessandroTrimarco/monetary-agent" class="tag-link">GitHub →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Technical Stack</div>
+  <h2>What I work with</h2>
+  <div class="stack-grid">
+    <div><div class="stack-category">AI / LLM</div><div class="stack-tags"><span class="stack-tag">OpenRouter</span><span class="stack-tag">Claude API</span><span class="stack-tag">Gemini</span><span class="stack-tag">Groq</span><span class="stack-tag">Whisper</span><span class="stack-tag">RAG</span><span class="stack-tag">Tool calling</span><span class="stack-tag">SSE streaming</span></div></div>
+    <div><div class="stack-category">Frontend</div><div class="stack-tags"><span class="stack-tag">Next.js 15</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Tailwind CSS</span><span class="stack-tag">shadcn/ui</span><span class="stack-tag">React</span></div></div>
+    <div><div class="stack-category">Backend</div><div class="stack-tags"><span class="stack-tag">PHP</span><span class="stack-tag">Node.js</span><span class="stack-tag">Python</span><span class="stack-tag">Prisma</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">MySQL</span></div></div>
+    <div><div class="stack-category">Automation</div><div class="stack-tags"><span class="stack-tag">n8n</span><span class="stack-tag">Telegram bots</span><span class="stack-tag">Claude Code + MCP</span><span class="stack-tag">Puppeteer</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="contact-box">
+    <h3>Open to remote opportunities</h3>
+    <p>AI engineering · LLM integration · automation consulting<br>
+    Buenos Aires, Argentina · UTC-3 · async-friendly · available now</p>
+    <div class="contact-links">
+      <a href="mailto:alevibecoding@gmail.com" class="contact-link">alevibecoding@gmail.com</a>
+      <a href="https://github.com/AlessandroTrimarco" class="contact-link">GitHub</a>
+      <a href="https://linkedin.com/in/alessandrotrimarco" class="contact-link">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>Alessandro Trimarco · AI Solutions Engineer · Buenos Aires, Argentina</footer>
+</body>
+</html>
